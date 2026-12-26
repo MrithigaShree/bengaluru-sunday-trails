@@ -9,13 +9,14 @@
 <link rel="icon" href="trail.svg">
 <link rel="stylesheet" href="style.css">
 <link rel="preload" as="image" href="images/sunday.jpg">
+<script defer src="places.js"></script>
 <script defer src="guide.js"></script>
 </head>
 <body id="top">
 <a href="#trips" class="skip">Skip to trips</a>
 <header><div class="wrap bar">
 <a class="logo" href="#top"><img src="trail.svg" alt="" width="49" height="46">Sunday Trails</a>
-<nav aria-label="Main"><a href="#trips" class="on">Explore trips</a><a href="#plan">Sunday plan</a><a href="#check">Before you go</a></nav>
+<nav aria-label="Main"><a href="#trips" class="on">Explore trips</a><a href="#plan">Sunday’s pick</a><a href="#check">Before you go</a></nav>
 <button class="saveList" aria-pressed="false"><i data-i="heart"></i>Saved <b>0</b></button>
 </div></header>
 <main>
@@ -23,7 +24,7 @@
 <div class="wrap">
 <div class="date"><i data-i="calendar"></i> Sunday, 27 December 2026</div>
 <h1>Bengaluru<br>family day <span>trips<svg viewBox="0 0 140 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12Q60 -6 137 6Q140 8 135 10Q78 5 4 14Z" fill="#ef782e"/></svg></span></h1>
-<p>Nine family outings from South Bengaluru. Discover art, heritage and waterfalls along the way.</p>
+<p>Twelve drives from South Bengaluru to art, palaces, gardens and waterfalls.</p>
 <a href="#plan" class="cta">See Sunday’s pick <i data-i="arrow"></i></a>
 </div>
 <svg class="edge" viewBox="0 0 1440 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 12Q65 4 137 12 T301 11 T465 14 T620 10 T790 12 T945 11 T1121 14 T1295 10 T1440 14V25H0Z"/></svg>
@@ -34,6 +35,7 @@
 <div class="filters" role="group" aria-label="Filter trips">
 <button data-type="All" aria-pressed="true">All trips</button>
 <button data-type="Culture"><i data-i="palette"></i>Arts &amp; culture</button>
+<button data-type="Science">Science</button>
 <button data-type="Nature"><i data-i="leaf"></i>Nature</button>
 <button data-type="Waterfalls"><i data-i="waves"></i>Waterfalls</button>
 </div>
@@ -58,14 +60,14 @@
 <p><strong>Optional Access Pass</strong> · ₹200 general or ₹100 for eligible visitors including ages 6–17 and seniors, with ID. Under 6s don’t need one. It covers additional exhibitions and limited-capacity digital experiences.</p>
 <div id="ticketLinks"></div>
 <h3>If plans change</h3>
-<p>If the session fills up, let each person pick a favourite artwork and tell its story. If MAP is unavailable, try <button class="inline" data-open="4">VITM across the road</button> after checking entry. One museum is plenty.</p>
-<button class="line" data-open="0">Maps, reviews &amp; sources <i data-i="arrow"></i></button>
+<p>If the session fills up, let each person pick a favourite artwork and tell its story. If MAP is unavailable, try <a class="inline" href="vitm.html">VITM across the road</a> after checking entry. One museum is plenty.</p>
+<a class="line" href="map.html">Full MAP day plan <i data-i="arrow"></i></a>
 </aside>
 </div>
 </div></section>
 <section id="check" class="wrap block">
 <h2>Before you go</h2>
-<p class="intro">Checked Saturday, 26 December 2026. MAP has a published event for Sunday. Other venues list routine hours or need a call. No waterfall flow, river conditions or reservoir access could be confirmed for 27 December.</p>
+<p class="intro">Checked Saturday, 26 December 2026. MAP has a published Sunday event. A summit at Bangalore Palace may affect access. Confirm entry and parking before driving. No waterfall flow, river conditions or reservoir access could be confirmed for 27 December.</p>
 <div class="notes">
 <article><div class="eyebrow"><i data-i="sun"></i>Sunday forecast</div>
 <h3>Ramanagara · 29° / 17°C</h3>
@@ -83,10 +85,10 @@
 <details id="credits"><summary>Photo credits &amp; guide notes</summary>
 <p>The opening illustration was made with OpenAI ImageGen. All destination photos are from Wikimedia Commons, resized and cropped for display. Each retains the licence shown.</p>
 <ul></ul>
-<p>Five routes and their drive estimates come from a family shortlist. The four city options have separate planning estimates. The times include leeway for city traffic and are estimates, not timed journeys. Each trip links to its own sources. Review counts and the named reviewer’s comments are family snapshots from 26 December 2026. Listings can change or require a sign-in. AccuWeather and Tripadvisor restricted automated access during link checks. Try News9 for the forecast or the place’s Maps listing for reviews. A Maps search may show several matches, so check the place name before routing.</p></details>
+<p>Five routes and their drive estimates come from a family shortlist. The seven city options have separate planning estimates. The times include leeway for city traffic and are estimates, not timed journeys. Each trip links to its own sources. Review counts and the named reviewer’s comments are family snapshots from 26 December 2026. Listings can change or require a sign-in. AccuWeather, BookMyShow and Tripadvisor restricted automated access during link checks. Try News9 for the forecast or the place’s Maps listing for reviews. A Maps search may show several matches, so check the place name before routing.</p></details>
 </section>
 </main>
 <footer><div class="wrap"><a class="logo" href="#top"><img src="trail.svg" width="42" alt="">Sunday Trails</a><a class="line" href="#top">Back to top ↑</a></div></footer>
-<dialog aria-labelledby="tripTitle"><button aria-label="Close trip" class="close"><i data-i="x"></i></button><div id="tripContent"></div></dialog>
+
 <div id="live" role="status" class="sr"></div>
 </body></html>
